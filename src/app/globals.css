@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+	--brand-50: #f4fdf2;
+	--brand-100: #def8d6;
+	--brand-200: #bceead;
+	--brand-300: #94e17f;
+	--brand-400: #73cb54;
+	--brand-500: #56ba45;
+	--brand-600: #3da73a;
+	--brand-700: #2e8d32;
+	--brand-800: #256d2b;
+	--brand-900: #1f5725;
+	--brand-950: #112f14;
+	--accent-50: #fff3fb;
+	--accent-100: #ffd7f2;
+	--accent-200: #ffafe5;
+	--accent-300: #ff7bd4;
+	--accent-400: #f04fbd;
+	--accent-500: #cb3da3;
+	--accent-600: #a42f85;
+	--accent-700: #86286d;
+	--accent-800: #6a2358;
+	--accent-900: #571f49;
+}
+
+@theme inline {
+	--color-brand-50: var(--brand-50);
+	--color-brand-100: var(--brand-100);
+	--color-brand-200: var(--brand-200);
+	--color-brand-300: var(--brand-300);
+	--color-brand-400: var(--brand-400);
+	--color-brand-500: var(--brand-500);
+	--color-brand-600: var(--brand-600);
+	--color-brand-700: var(--brand-700);
+	--color-brand-800: var(--brand-800);
+	--color-brand-900: var(--brand-900);
+	--color-brand-950: var(--brand-950);
+	--color-accent-50: var(--accent-50);
+	--color-accent-100: var(--accent-100);
+	--color-accent-200: var(--accent-200);
+	--color-accent-300: var(--accent-300);
+	--color-accent-400: var(--accent-400);
+	--color-accent-500: var(--accent-500);
+	--color-accent-600: var(--accent-600);
+	--color-accent-700: var(--accent-700);
+	--color-accent-800: var(--accent-800);
+	--color-accent-900: var(--accent-900);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: var(--font-body), "Segoe UI", sans-serif;
+	background:
+		radial-gradient(circle at 8% 10%, rgba(115, 203, 84, 0.18), transparent 34%),
+		radial-gradient(circle at 92% 14%, rgba(240, 79, 189, 0.14), transparent 36%),
+		#ffffff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-heading), Georgia, serif;
+	line-height: 1.15;
+}
+
+main {
+	animation: fade-in 0.45s ease-out;
+}
+
+@keyframes fade-in {
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
